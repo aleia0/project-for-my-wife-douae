@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-b from-[#f7c9d4] to-[#f0a9c0] text-[#5c3a46];
+}
+.btn-primary {
+  @apply inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-white bg-roseDeep hover:bg-roseMid shadow-lg transition;
+}
+.card {
+  @apply rounded-2xl bg-white/80 backdrop-blur shadow-heart p-6 border border-white/60;
+}
